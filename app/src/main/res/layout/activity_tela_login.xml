@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--Barra de rolagem-->
+<androidx.core.widget.NestedScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_seg_saude"
+    tools:context=".TelaLogin">
+
+<!-- Logo SEGSAUDE -->
+    <ImageView
+        android:id="@+id/logo_segsaude"
+        android:layout_width="344.6787px"
+        android:layout_height="229.8724px"
+        android:layout_marginTop="20dp"
+        android:src="@drawable/logosegsaude"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
+
+<!-- Container para email e senha -->
+    <View
+        android:id="@+id/containerComponentes"
+        style="@style/ContainerComponentes"
+        android:layout_marginTop="120dp"
+        android:alpha="0.6"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/logo_segsaude" />
+
+<!-- Campo email -->
+    <EditText
+        android:id="@+id/edit_email"
+        style="@style/Edit_Text"
+        android:hint="Email"
+        android:alpha="0.5"
+        android:drawableRight="@drawable/ic_email"
+        android:inputType="textEmailAddress"
+        app:layout_constraintStart_toStartOf="@id/containerComponentes"
+        app:layout_constraintEnd_toEndOf="@id/containerComponentes"
+        app:layout_constraintTop_toTopOf="@id/containerComponentes"
+        />
+
+<!-- Campo senha -->
+    <EditText
+        android:id="@+id/edit_senha"
+        style="@style/Edit_Text"
+        android:hint="Senha"
+        android:alpha="0.5"
+        android:drawableRight="@drawable/ic_olhos"
+        android:inputType="numberPassword"
+        app:layout_constraintStart_toStartOf="@id/containerComponentes"
+        app:layout_constraintEnd_toEndOf="@id/containerComponentes"
+        app:layout_constraintTop_toBottomOf="@id/edit_email"
+        />
+
+<!-- Botão de entrar -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/bt_entrar"
+        style="@style/Botao"
+        android:alpha="0.8"
+        android:text="@string/entrar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edit_senha"
+        />
+
+<!-- Barra de carregar -->
+    <ProgressBar
+        android:id="@+id/barra_progresso"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:visibility="invisible"
+        android:indeterminateTint="@color/verde"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/bt_entrar"
+        />
+
+<!-- Texto de cadastro de senha -->
+
+    <TextView
+        android:id="@+id/texto_tela_de_cadastro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/texto_cadastro"
+        android:textSize="12dp"
+        android:textColor="@color/grafite"
+        android:textStyle="normal"
+        android:layout_marginTop="55dp"
+        android:layout_marginBottom="30dp"
+        app:layout_constraintTop_toTopOf="@id/barra_progresso"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

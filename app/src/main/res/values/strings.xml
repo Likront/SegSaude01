@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SegSaude</string>
+    <string name="entrar">Entrar</string>
+    <string name="texto_cadastro">Não tem conta? <font color="#02B563"><b>Cadastre-se aqui</b></font></string>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_seg_saude"
+    tools:context=".TelaPrincipal">
+
+
+<!-- Ìcone usuario (menor) nome -->
+    <ImageView
+        android:id="@+id/icone_usuario"
+        android:layout_width="42px"
+        android:layout_height="51px"
+        android:layout_marginTop="15dp"
+        android:layout_marginLeft="15dp"
+        android:background="@drawable/usuario_fig_tela_principal_nome"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+
+        />
+
+<!-- Nome do usuário -->
+    <TextView
+        android:id="@+id/texto_nome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="@color/white"
+        android:layout_marginLeft="8dp"
+        android:textSize="10sp"
+        android:textStyle="normal"
+        app:layout_constraintStart_toEndOf="@id/icone_usuario"
+        app:layout_constraintTop_toTopOf="@id/icone_usuario"
+        app:layout_constraintBottom_toBottomOf="@id/icone_usuario"
+        />
+
+<!-- Ìcone email -->
+    <ImageView
+        android:id="@+id/icone_email"
+        android:layout_width="42.5656px"
+        android:layout_height="42.5656px"
+        android:background="@drawable/ic_email_tela_principal"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="15dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/icone_usuario"
+        />
+<!--Email do usuario -->
+    <TextView
+        android:id="@+id/texto_email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textColor="@color/white"
+        android:layout_marginLeft="8dp"
+        android:textSize="10sp"
+        android:textStyle="normal"
+        app:layout_constraintStart_toEndOf="@id/icone_email"
+        app:layout_constraintTop_toTopOf="@id/icone_email"
+        app:layout_constraintBottom_toBottomOf="@id/icone_email"
+        />
+
+<!-- Botão deslogar -->
+    <Button
+        android:id="@+id/bt_deslogar"
+        android:layout_width="130dp"
+        android:layout_height="40dp"
+        android:text="Deslogar"
+        android:textColor="@color/white"
+        android:textSize="12dp"
+        android:textAllCaps="false"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/icone_email"
+        android:backgroundTint="@color/verde"
+        android:layout_marginTop="5dp"
+        android:layout_marginLeft="20dp"
+        app:cornerRadius="8dp"
+        />
+</androidx.constraintlayout.widget.ConstraintLayout>
